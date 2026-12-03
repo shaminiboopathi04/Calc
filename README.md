@@ -72,12 +72,13 @@ cal.html
             <br><br>
             <div class="child">
                 <button onclick="Result()">=</button>
-                <button onclick="clear()">AC</button>
+                <button onclick="clearDisplay()">AC</button>
             </div>
         </div>
     </div>
 </body>
 </html>
+
 ```
 
 

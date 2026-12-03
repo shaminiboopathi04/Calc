@@ -10,9 +10,7 @@ function Result()
     document.getElementById('display').value = eval(expr);
 }
 
-function clear()
+function clearDisplay()
 {
     document.getElementById('display').value = "";
 }
-
-window.clear = clear;
