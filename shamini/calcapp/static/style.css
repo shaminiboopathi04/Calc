@@ -1,0 +1,54 @@
+body
+{
+    text-align: center;
+}
+
+h1
+{
+    color: purple;
+}
+
+h3
+{
+    color: rgb(143, 229, 5);
+}
+
+.container
+{
+    border: 3px solid skyblue;
+    width: 30%;
+    padding: 20px;
+    background: linear-gradient(45deg, pink, yellow, skyblue);
+    border-radius: 10px;
+}
+
+input
+{
+    width: 90%;
+    padding: 12px;
+    font-size: 22px;
+}
+
+button
+{
+    border-radius: 50%;
+    border: 2px solid purple;
+    background: lavender;
+    width: 55px;
+    height: 55px;
+    font-size: 20px;
+    box-shadow: 10px 10px 40px grey;
+}
+
+.parent
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.child
+{
+    display: flex;
+    justify-content: space-around;
+}

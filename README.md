@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:03-12-2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -25,8 +25,64 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+cal.html
+```
+<html>
+<head>
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="Myscript.js"></script>
+</head>
+<body>
+    <h1>SIMPLE CALCULATOR</h1>
+    <h3>SHAMINI - 26016698</h3>
+    <div class="container">
+        <input type="text" disabled id="display">
+        <br><br>
+        <div class="parent">
+            <div class="child">
+                <button onclick="append('1')">1</button>
+                <button onclick="append('2')">2</button>
+                <button onclick="append('3')">3</button>
+            </div>
+            <br><br>
+            <div class="child">
+                <button onclick="append('4')">4</button>
+                <button onclick="append('5')">5</button>
+                <button onclick="append('6')">6</button>
+            </div>
+            <br><br>
+            <div class="child">
+                <button onclick="append('7')">7</button>
+                <button onclick="append('8')">8</button>
+                <button onclick="append('9')">9</button>
+            </div>
+            <br><br>
+            <div class="child">
+                <button onclick="append('+')">+</button>
+                <button onclick="append('-')">-</button>
+                <button onclick="append('*')">*</button>
+            </div>
+            <br><br>
+            <div class="child">
+                <button onclick="append('/')">/</button>
+                <button onclick="append('0')">0</button>
+                <button onclick="append('.')">.</button>
+            </div>
+            <br><br>
+            <div class="child">
+                <button onclick="Result()">=</button>
+                <button onclick="clear()">AC</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+```
+
 
 ## OUTPUT:
-
+![alt text](<Screenshot (233).png>) 
+![alt text](<Screenshot (232).png>)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
